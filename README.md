@@ -1,2 +1,6 @@
-# my_protfolio
-my  personal protfolio 
+# Kumar pathivada- Personal portfolio
+
+
+this  is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+
+
